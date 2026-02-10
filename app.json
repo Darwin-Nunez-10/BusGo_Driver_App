@@ -8,6 +8,7 @@
     "scheme": "busgodriverapp",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
+    "owner": "BusGo",
     "ios": {
       "supportsTablet": true
     },
